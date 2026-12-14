@@ -1,0 +1,110 @@
+]633;E;for run in $(cat runs-baseline.txt)\x3b do   bash scripts/run-metrics.sh "$run"\x3b done > docs/baseline-raw.tsv;906bbf81-a372-44a6-85d8-4843cdb1db25]633;Crun=49634880392 total_s=202 conclusion=success
+test	Set up job	success	1
+test	Run actions/checkout@v6	success	1
+test	Run actions/setup-node@v6	success	1
+test	Runner facts	success	0
+test	Start resource sampling	success	1
+test	Run npm ci --no-audit --no-fund	success	17
+test	Run npm run lint:ci	success	11
+test	Run npm run frontend:typecheck	success	6
+test	Mark unit stage start	success	0
+test	Unit tests	success	8
+test	Report unit stage peak resources	success	0
+test	Run npm run test:integration	success	58
+test	Run npx playwright install --with-deps chromium	success	19
+test	E2E tests	success	59
+test	Run npm run build	success	11
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	1
+test	Complete job	success	0
+e2e_s=59 build_s=11 peak_ram_mb=2770 peak_disk_delta_mb=2857
+time_to_first_failure_s=none
+run=49634859018 total_s=261 conclusion=success
+test	Set up job	success	1
+test	Run actions/checkout@v6	success	2
+test	Run actions/setup-node@v6	success	0
+test	Runner facts	success	0
+test	Start resource sampling	success	0
+test	Run npm ci --no-audit --no-fund	success	23
+test	Run npm run lint:ci	success	14
+test	Run npm run frontend:typecheck	success	8
+test	Mark unit stage start	success	0
+test	Unit tests	success	10
+test	Report unit stage peak resources	success	0
+test	Run npm run test:integration	success	61
+test	Run npx playwright install --with-deps chromium	success	46
+test	E2E tests	success	70
+test	Run npm run build	success	16
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	0
+test	Complete job	success	0
+e2e_s=70 build_s=16 peak_ram_mb=2765 peak_disk_delta_mb=2859
+time_to_first_failure_s=none
+run=49634835466 total_s=220 conclusion=success
+test	Set up job	success	3
+test	Run actions/checkout@v6	success	4
+test	Run actions/setup-node@v6	success	5
+test	Runner facts	success	0
+test	Start resource sampling	success	0
+test	Run npm ci --no-audit --no-fund	success	15
+test	Run npm run lint:ci	success	10
+test	Run npm run frontend:typecheck	success	5
+test	Mark unit stage start	success	0
+test	Unit tests	success	6
+test	Report unit stage peak resources	success	0
+test	Run npm run test:integration	success	45
+test	Run npx playwright install --with-deps chromium	success	60
+test	E2E tests	success	49
+test	Run npm run build	success	12
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	0
+test	Complete job	success	0
+e2e_s=49 build_s=12 peak_ram_mb=2778 peak_disk_delta_mb=2747
+time_to_first_failure_s=none
+run=49634814070 total_s=207 conclusion=success
+test	Set up job	success	3
+test	Run actions/checkout@v6	success	4
+test	Run actions/setup-node@v6	success	6
+test	Runner facts	success	0
+test	Start resource sampling	success	0
+test	Run npm ci --no-audit --no-fund	success	15
+test	Run npm run lint:ci	success	10
+test	Run npm run frontend:typecheck	success	6
+test	Mark unit stage start	success	0
+test	Unit tests	success	6
+test	Report unit stage peak resources	success	0
+test	Run npm run test:integration	success	44
+test	Run npx playwright install --with-deps chromium	success	46
+test	E2E tests	success	48
+test	Run npm run build	success	10
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	1
+test	Complete job	success	0
+e2e_s=48 build_s=10 peak_ram_mb=2745 peak_disk_delta_mb=2747
+time_to_first_failure_s=none
+run=49634791357 total_s=228 conclusion=success
+test	Set up job	success	1
+test	Run actions/checkout@v6	success	1
+test	Run actions/setup-node@v6	success	0
+test	Runner facts	success	1
+test	Start resource sampling	success	0
+test	Run npm ci --no-audit --no-fund	success	21
+test	Run npm run lint:ci	success	13
+test	Run npm run frontend:typecheck	success	7
+test	Mark unit stage start	success	0
+test	Unit tests	success	10
+test	Report unit stage peak resources	success	0
+test	Run npm run test:integration	success	63
+test	Run npx playwright install --with-deps chromium	success	20
+test	E2E tests	success	68
+test	Run npm run build	success	14
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	0
+test	Complete job	success	1
+e2e_s=68 build_s=14 peak_ram_mb=2660 peak_disk_delta_mb=2859
+time_to_first_failure_s=none
