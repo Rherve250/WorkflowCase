@@ -1,0 +1,95 @@
+]633;E;for run in $(cat runs-a.txt)\x3b do   bash scripts/run-metrics.sh "$run"\x3b done > docs/a-raw.tsv;906bbf81-a372-44a6-85d8-4843cdb1db25]633;Crun=49635139203 total_s=215 conclusion=success
+test	Set up job	success	2
+test	Run actions/checkout@v6	success	5
+test	Run actions/setup-node@v6	success	8
+test	Start resource sampler	success	0
+test	Run npm ci --prefer-offline --no-audit --no-fund	success	12
+test	Run npm run lint:ci	success	10
+test	Run npm run frontend:typecheck	success	5
+test	Unit tests (W workers)	success	6
+test	Run npm run test:integration	success	45
+test	Run npx playwright install --with-deps chromium	success	56
+test	E2E tests	success	48
+test	Run npm run build	success	10
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	1
+test	Complete job	success	0
+e2e_s=48 build_s=10 peak_ram_mb=2743 peak_disk_delta_mb=2494
+time_to_first_failure_s=none
+run=49635115398 total_s=203 conclusion=success
+test	Set up job	success	0
+test	Run actions/checkout@v6	success	2
+test	Run actions/setup-node@v6	success	5
+test	Start resource sampler	success	0
+test	Run npm ci --prefer-offline --no-audit --no-fund	success	16
+test	Run npm run lint:ci	success	12
+test	Run npm run frontend:typecheck	success	6
+test	Unit tests (W workers)	success	7
+test	Run npm run test:integration	success	58
+test	Run npx playwright install --with-deps chromium	success	20
+test	E2E tests	success	56
+test	Run npm run build	success	12
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	0
+test	Complete job	success	0
+e2e_s=56 build_s=12 peak_ram_mb=2785 peak_disk_delta_mb=2605
+time_to_first_failure_s=none
+run=49635089688 total_s=210 conclusion=success
+test	Set up job	success	0
+test	Run actions/checkout@v6	success	1
+test	Run actions/setup-node@v6	success	2
+test	Start resource sampler	success	0
+test	Run npm ci --prefer-offline --no-audit --no-fund	success	14
+test	Run npm run lint:ci	success	11
+test	Run npm run frontend:typecheck	success	6
+test	Unit tests (W workers)	success	7
+test	Run npm run test:integration	success	51
+test	Run npx playwright install --with-deps chromium	success	46
+test	E2E tests	success	53
+test	Run npm run build	success	12
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	0
+test	Complete job	success	0
+e2e_s=53 build_s=12 peak_ram_mb=2807 peak_disk_delta_mb=2605
+time_to_first_failure_s=none
+run=49635057548 total_s=229 conclusion=success
+test	Set up job	success	0
+test	Run actions/checkout@v6	success	2
+test	Run actions/setup-node@v6	success	3
+test	Start resource sampler	success	0
+test	Run npm ci --prefer-offline --no-audit --no-fund	success	18
+test	Run npm run lint:ci	success	14
+test	Run npm run frontend:typecheck	success	8
+test	Unit tests (W workers)	success	9
+test	Run npm run test:integration	success	61
+test	Run npx playwright install --with-deps chromium	success	21
+test	E2E tests	success	69
+test	Run npm run build	success	14
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	1
+test	Complete job	success	0
+e2e_s=69 build_s=14 peak_ram_mb=2701 peak_disk_delta_mb=2606
+time_to_first_failure_s=none
+run=49635034042 total_s=185 conclusion=success
+test	Set up job	success	1
+test	Run actions/checkout@v6	success	1
+test	Run actions/setup-node@v6	success	4
+test	Start resource sampler	success	0
+test	Run npm ci --prefer-offline --no-audit --no-fund	success	15
+test	Run npm run lint:ci	success	10
+test	Run npm run frontend:typecheck	success	6
+test	Unit tests (W workers)	success	7
+test	Run npm run test:integration	success	52
+test	Run npx playwright install --with-deps chromium	success	18
+test	E2E tests	success	52
+test	Run npm run build	success	11
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	0
+test	Post Run actions/checkout@v6	success	0
+test	Complete job	success	0
+e2e_s=52 build_s=11 peak_ram_mb=2669 peak_disk_delta_mb=2604
+time_to_first_failure_s=none
