@@ -1,0 +1,19 @@
+]633;E;for run in $(cat runs-baseline.txt)\x3b do   bash scripts/run-metrics.sh "$run"\x3b done > docs/baseline-raw.tsv;2d6fe6c3-c618-4be2-8ea3-fef71546d408]633;Crun=49530606484 total_s=166 conclusion=success
+test	Set up job	success	1
+test	Run actions/checkout@v6	success	1
+test	Run actions/setup-node@v6	success	3
+test	Start resource sampler	success	0
+test	Run npm ci --prefer-offline --no-audit --no-fund	success	14
+test	Run npm run lint:ci	success	8
+test	Run npm run frontend:typecheck	success	5
+test	Unit tests (W workers)	success	6
+test	Run npm run test:integration	success	43
+test	Run npx playwright install --with-deps chromium	success	19
+test	E2E tests	success	47
+test	Run npm run build	success	10
+test	Report peak resources	success	0
+test	Post Run actions/setup-node@v6	success	2
+test	Post Run actions/checkout@v6	success	1
+test	Complete job	success	0
+e2e_s=47 build_s=10 peak_ram_mb=2705 peak_disk_delta_mb=2856
+time_to_first_failure_s=none

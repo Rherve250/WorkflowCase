@@ -1,0 +1,86 @@
+]633;E;for run in $(cat runs-c.txt)\x3b do   bash scripts/run-metrics.sh "$run"\x3b done > docs/c-raw.tsv;2d6fe6c3-c618-4be2-8ea3-fef71546d408]633;Crun=49547044716 total_s=315 conclusion=success
+unit	Set up job	success	1
+unit	Run actions/checkout@v6	success	1
+unit	Run actions/setup-node@v6	success	0
+unit	Start resource sampler	success	0
+unit	Run npm ci  --no-audit --no-fund	success	21
+unit	Run npm run lint:ci && npm run  frontend:typecheck	success	20
+unit	Run npm run test:unit	success	9
+unit	Archive node_modules	success	41
+unit	Upload node_modules artifact	success	11
+unit	Post Run actions/setup-node@v6	success	0
+unit	Post Run actions/checkout@v6	success	0
+unit	Complete job	success	0
+integration	Set up job	success	2
+integration	Run actions/checkout@v6	success	0
+integration	Run actions/setup-node@v6	success	1
+integration	Download node_modules artifact	success	12
+integration	Run tar -xzf node_modules.tar.gz	success	4
+integration	Run npm run test:integration	success	57
+integration	Post Run actions/setup-node@v6	success	0
+integration	Post Run actions/checkout@v6	success	1
+integration	Complete job	success	0
+e2e	Set up job	success	0
+e2e	Run actions/checkout@v6	success	1
+e2e	Run actions/setup-node@v6	success	1
+e2e	Download node_modules artifact	success	3
+e2e	Run tar -xzf node_modules.tar.gz	success	4
+e2e	Run npx playwright install --with-deps chromium	success	18
+e2e	E2E tests	success	49
+e2e	Post Run actions/setup-node@v6	success	0
+e2e	Post Run actions/checkout@v6	success	1
+e2e	Complete job	success	0
+build	Set up job	success	1
+build	Run actions/checkout@v6	success	1
+build	Run actions/setup-node@v6	success	0
+build	Download node_modules artifact	success	8
+build	Run tar -xzf node_modules.tar.gz	success	5
+build	Run npm run build	success	18
+build	Post Run actions/setup-node@v6	success	0
+build	Post Run actions/checkout@v6	success	1
+build	Complete job	success	0
+e2e_s=49 build_s=18 peak_ram_mb=unavailable peak_disk_delta_mb=unavailable
+time_to_first_failure_s=none
+run=49534360924 total_s=325 conclusion=success
+unit	Set up job	success	1
+unit	Run actions/checkout@v6	success	1
+unit	Run actions/setup-node@v6	success	0
+unit	Start resource sampler	success	0
+unit	Run npm ci  --no-audit --no-fund	success	21
+unit	Run npm run lint:ci && npm run  frontend:typecheck	success	19
+unit	Run npm run test:unit	success	9
+unit	Archive node_modules	success	40
+unit	Upload node_modules artifact	success	11
+unit	Post Run actions/setup-node@v6	success	0
+unit	Post Run actions/checkout@v6	success	0
+unit	Complete job	success	0
+integration	Set up job	success	2
+integration	Run actions/checkout@v6	success	2
+integration	Run actions/setup-node@v6	success	2
+integration	Download node_modules artifact	success	14
+integration	Run tar -xzf node_modules.tar.gz	success	4
+integration	Run npm run test:integration	success	46
+integration	Post Run actions/setup-node@v6	success	0
+integration	Post Run actions/checkout@v6	success	1
+integration	Complete job	success	0
+e2e	Set up job	success	2
+e2e	Run actions/checkout@v6	success	1
+e2e	Run actions/setup-node@v6	success	0
+e2e	Download node_modules artifact	success	10
+e2e	Run tar -xzf node_modules.tar.gz	success	4
+e2e	Run npx playwright install --with-deps chromium	success	20
+e2e	E2E tests	success	55
+e2e	Post Run actions/setup-node@v6	success	1
+e2e	Post Run actions/checkout@v6	success	0
+e2e	Complete job	success	0
+build	Set up job	success	2
+build	Run actions/checkout@v6	success	0
+build	Run actions/setup-node@v6	success	1
+build	Download node_modules artifact	success	10
+build	Run tar -xzf node_modules.tar.gz	success	5
+build	Run npm run build	success	16
+build	Post Run actions/setup-node@v6	success	0
+build	Post Run actions/checkout@v6	success	1
+build	Complete job	success	0
+e2e_s=55 build_s=16 peak_ram_mb=unavailable peak_disk_delta_mb=unavailable
+time_to_first_failure_s=none

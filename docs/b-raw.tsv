@@ -1,0 +1,53 @@
+]633;E;for run in $(cat runs-b.txt)\x3b do   bash scripts/run-metrics.sh "$run"\x3b done > docs/b-raw.tsv;2d6fe6c3-c618-4be2-8ea3-fef71546d408]633;Crun=49536758543 total_s=168 conclusion=success
+analyze	Set up job	success	0
+analyze	Run actions/checkout@v6	success	1
+analyze	Start resource sampler	success	0
+analyze	Run BASE=""	success	0
+analyze	Run node .github/scripts/map-changes-to-tests.js changed-files.txt	success	0
+analyze	Report peak resources	success	0
+analyze	Post Run actions/checkout@v6	success	0
+analyze	Complete job	success	0
+integration	Set up job	success	2
+integration	Run actions/checkout@v6	success	3
+integration	Run actions/setup-node@v6	success	3
+integration	Start resource sampler	success	0
+integration	Run npm ci  --no-audit --no-fund	success	15
+integration	Run npm run test:integration	success	48
+integration	Report peak resources	success	0
+integration	Post Run actions/setup-node@v6	success	0
+integration	Post Run actions/checkout@v6	success	1
+integration	Complete job	success	0
+unit	Set up job	success	3
+unit	Run actions/checkout@v6	success	4
+unit	Run actions/setup-node@v6	success	5
+unit	Start resource sampler	success	0
+unit	Run npm ci  --no-audit --no-fund	success	15
+unit	Run npm run lint:ci && npm run  frontend:typecheck	success	15
+unit	Run npm run test:unit	success	6
+unit	Report peak resources	success	0
+unit	Post Run actions/setup-node@v6	success	0
+unit	Post Run actions/checkout@v6	success	0
+unit	Complete job	success	0
+e2e	Set up job	success	1
+e2e	Run actions/checkout@v6	success	4
+e2e	Run actions/setup-node@v6	success	9
+e2e	Start resource sampler	success	0
+e2e	Run npm ci --prefer-offline --no-audit --no-fund	success	11
+e2e	Run npx playwright install --with-deps chromium	success	37
+e2e	E2E tests	success	48
+e2e	Report peak resources	success	0
+e2e	Post Run actions/setup-node@v6	success	0
+e2e	Post Run actions/checkout@v6	success	0
+e2e	Complete job	success	0
+build	Set up job	success	1
+build	Run actions/checkout@v6	success	1
+build	Run actions/setup-node@v6	success	5
+build	Start resource sampler	success	0
+build	Run npm ci	success	16
+build	Run npm run build	success	13
+build	Report peak resources	success	0
+build	Post Run actions/setup-node@v6	success	0
+build	Post Run actions/checkout@v6	success	1
+build	Complete job	success	0
+e2e_s=48 build_s=13 peak_ram_mb=2577 peak_disk_delta_mb=1255
+time_to_first_failure_s=none
