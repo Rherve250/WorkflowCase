@@ -2,6 +2,8 @@ name: CI Candidate B (Change-Based Selection)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [brokecode]
 
 permissions:
   actions: read
