@@ -4,6 +4,10 @@ name: CI Candidate B (Change-Based Selection)
 # in a commit instead of running every test suite on every execution.
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - err
+ 
   
 
 permissions:

@@ -61,7 +61,7 @@ const parseManualStepsFromRow = (row, normalizeStepExpected) => {
     }
   }
 
-  return steps;
+  return [];
 };
 
 const resolveImportWorksheet = (workbook) => {
